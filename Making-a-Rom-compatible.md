@@ -19,6 +19,7 @@ You will need to revert the following commits in frameworks base before cherry p
     git revert 94f53797c403473c5641ac20f375d4511cb07e32
 
 The commit messages for those are these:
+
     base: Fix the problems for runtime overlay.
     androidfw: Init the items which are not present in the idmap as 0xffffffff.
     androidfw: Use the last package to create idmap.
