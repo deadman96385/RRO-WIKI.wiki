@@ -10,9 +10,13 @@
 
 **Step 5:** Open Overlay Manager so it can Initialize and create the required folders
 
-**Step 6:** Try out the included sample overlays or go to the community/experimental overlays tab in the G+ community to try user made ones.
+**Step 6:** Try out the included sample overlays
 
-# Currently the following roms on these devices are supported:
+You can go here to learn how to use community made overlays
+
+You can go here to learn how to create your own RRO overlays
+
+# Roms with RRO Support:
 
 | Roms          | Devices       |
 | ------------- |:-------------:|
