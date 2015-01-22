@@ -1,1 +1,1 @@
-Home Page i just want something of a guide that looks good
+![](http://i.imgur.com/k15Pzyg.png)
