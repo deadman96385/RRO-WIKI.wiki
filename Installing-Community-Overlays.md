@@ -6,17 +6,17 @@
 
 **Step 3:** Copy the overlay apk into /sdcard/SykoPath-Overlays/Other Overlays
 
-**Step 4:** Go into the Layers app and click refreh 
+**Step 4:** Go into the Layers app and click refresh 
 
 **Step 5:** Scroll to the Other overlays section
 
 **Step 6:** Press the "Open Category Folder" option
 
-You will now see a list of overlays that you have added, if a overlay is activated it will have a blue background.
+You will now see a list of overlays that you have added, if an overlay is activated it will have a blue background.
 
-**Step 7:** Long press on the overlay you added this will open a FAB menu.
+**Step 7:** Long press on the overlay you added - this will open a FAB menu.
 
-**Step 8:** Click the icon that looks like two pages overlaid (You also can click the menu button and select 'Copy Ovl(s) To /vendor/overlay')
+**Step 8:** Click the icon that looks like two pages overlaid (You can also click the menu button and select 'Copy Ovl(s) To /vendor/overlay')
 
 **Step 9:** Select if you want to reboot now or later (Keep in mind nothing will be changed until you reboot)
 
