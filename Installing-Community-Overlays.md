@@ -26,7 +26,7 @@ You will now see a list of overlays that you have added, if a overlay is activat
 
 **Step 2:** Long press on the overlay you want disabled and click the trash icon
 
-# Fixing bootloops from installing a bad overlay
+# Fixing bootloops from a bad overlay
 
 **TWRP**
 
