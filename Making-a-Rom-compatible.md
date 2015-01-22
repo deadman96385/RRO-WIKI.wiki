@@ -1,4 +1,4 @@
-# How to make a unsupported Rom compatible
+# How to make a unsupported Rom compatible with layers 1.0
 
 **AOSP Based**
 
