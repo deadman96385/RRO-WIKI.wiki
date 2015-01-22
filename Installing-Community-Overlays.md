@@ -1,4 +1,4 @@
-# How to install overlays (Themes)
+# How to install Overlays (Themes)
 
 **Step 1:** Find an overlay/overlays you want to install
 
