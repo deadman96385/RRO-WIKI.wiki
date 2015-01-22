@@ -6,7 +6,7 @@
 
 **Step 3:** You will need to apply for the Google Play Beta test of the [Layers BETA](https://play.google.com/apps/testing/org.bitsyko.overlaymanager)
 
-**Step 4:** Download the [Layers](https://play.google.com/store/apps/details?id=org.bitsyko.overlaymanager) on to your device
+**Step 4:** Download the [Layers](https://play.google.com/store/apps/details?id=org.bitsyko.overlaymanager) app on to your device
 
 **Step 5:** Open the Layers app so it can Initialize and create the required folders
 
