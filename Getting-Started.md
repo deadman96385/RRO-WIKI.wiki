@@ -5,6 +5,7 @@
 Currently the following roms on these devices are supported:
 
 **Nexus 5:**
+
 [_**Frank N5**_](http://forum.xda-developers.com/google-nexus-5/development/l-android-lpv-dev-n5-enhanced-t2856934)
 
 [_**Simple AOSP**_](http://forum.xda-developers.com/google-nexus-5/development/rom-simpleaosp-t2933419)
@@ -12,6 +13,7 @@ Currently the following roms on these devices are supported:
 [_**Terminus**_](http://forum.xda-developers.com/google-nexus-5/development/android-5-0-0r7-lrx21v-t2950499)
 
 **HTC One M8**
+
 [_**LiquidSmooth**_](http://www.drdevs.com/devs/teamliquid/Nightly/?dir=HTC_One_M8_Unified/NO_THEME_Engine)
 
 More roms/devices to come
