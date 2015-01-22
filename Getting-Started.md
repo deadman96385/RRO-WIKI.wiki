@@ -6,9 +6,9 @@
 
 **Step 3:** You will need to apply for the Google Play Beta test of the [Overlay Manager BETA](https://play.google.com/apps/testing/org.bitsyko.overlaymanager)
 
-**Step 4:** Download the Overlay Manager on to your device
+**Step 4:** Download the [Overlay Manager](https://play.google.com/store/apps/details?id=org.bitsyko.overlaymanager) on to your device
 
-**Step 5:** Open Overlay Manager so it can Initialize and create the required folders
+**Step 5:** Open the Overlay Manager so it can Initialize and create the required folders
 
 **Step 6:** Try out the included sample overlays
 
