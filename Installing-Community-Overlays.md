@@ -30,4 +30,8 @@ You will now see a list of overlays that you have added, if a overlay is activat
 
 **TWRP**
 
-Go /sdcard/SykoPath-Overlays/Other Overlays and remove the bad apk overlay
+Step 1: Go to Advanced
+
+Step 2: Go to file manager
+
+Step 3: Go to /sdcard/SykoPath-Overlays/Other Overlays and remove the bad overlay apk
