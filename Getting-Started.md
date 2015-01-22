@@ -14,16 +14,22 @@
 
 # Currently the following roms on these devices are supported:
 
-1**Nexus 5:**
+| Roms          | Devices       |
+| ------------- |:-------------:|
+| LiquidSmooth  | [HTC ONE M8](http://www.drdevs.com/devs/teamliquid/Nightly/?dir=HTC_One_M8_Unified/NO_THEME_Engine) |
+| Simple-AOSP   | [Nexus 5](http://forum.xda-developers.com/google-nexus-5/development/rom-simpleaosp-t2933419)      |
+| Terminus      | [Nexus 5](http://forum.xda-developers.com/google-nexus-5/development/android-5-0-0r7-lrx21v-t2950499)      |
+| Frank N5     | [Nexus 5](http://forum.xda-developers.com/google-nexus-5/development/l-android-lpv-dev-n5-enhanced-t2856934)      |
 
-2[_**Frank N5**_](http://forum.xda-developers.com/google-nexus-5/development/l-android-lpv-dev-n5-enhanced-t2856934)
+**Nexus 5:**
 
-3[_**Simple AOSP**_](http://forum.xda-developers.com/google-nexus-5/development/rom-simpleaosp-t2933419)
+[_**Frank N5**_](http://forum.xda-developers.com/google-nexus-5/development/l-android-lpv-dev-n5-enhanced-t2856934)
 
-4[_**Terminus**_](http://forum.xda-developers.com/google-nexus-5/development/android-5-0-0r7-lrx21v-t2950499)
+[_**Simple AOSP**_](http://forum.xda-developers.com/google-nexus-5/development/rom-simpleaosp-t2933419)
 
-5**HTC One M8**
+[_**Terminus**_](http://forum.xda-developers.com/google-nexus-5/development/android-5-0-0r7-lrx21v-t2950499)
 
-6[_**LiquidSmooth**_](http://www.drdevs.com/devs/teamliquid/Nightly/?dir=HTC_One_M8_Unified/NO_THEME_Engine)
+**HTC One M8**
 
+[_*LiquidSmooth**_](http://www.drdevs.com/devs/teamliquid/Nightly/?dir=HTC_One_M8_Unified/NO_THEME_Engine)
 
