@@ -1,4 +1,4 @@
-**How to install community made overlays**
+# How to install community made overlays
 
 **Step 1:** Find an overlay/overlays you want to install
 
