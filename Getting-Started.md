@@ -4,7 +4,7 @@
 
 **Step 2:** You will then need to join the [BitSyko Development] (https://plus.google.com/u/0/communities/102261717366580091389) G+ community
 
-**Step 3:** You will need to apply for the Google Play Beta testing of the [Overlay Manager BETA](https://play.google.com/apps/testing/org.bitsyko.overlaymanager)
+**Step 3:** You will need to apply for the Google Play Beta test of the [Overlay Manager BETA](https://play.google.com/apps/testing/org.bitsyko.overlaymanager)
 
 **Step 4:** Download the Overlay Manager on to your device
 
