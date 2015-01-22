@@ -12,10 +12,6 @@
 
 **Step 6:** Try out the included sample overlays
 
-You can go here to learn how to use community made overlays
-
-You can go here to learn how to create your own RRO overlays
-
 # Roms with RRO Support:
 
 | Roms          | Devices       |
@@ -24,3 +20,9 @@ You can go here to learn how to create your own RRO overlays
 | Simple-AOSP   | [Nexus 5](http://forum.xda-developers.com/google-nexus-5/development/rom-simpleaosp-t2933419)      |
 | Terminus      | [Nexus 5](http://forum.xda-developers.com/google-nexus-5/development/android-5-0-0r7-lrx21v-t2950499)      |
 | Frank N5     | [Nexus 5](http://forum.xda-developers.com/google-nexus-5/development/l-android-lpv-dev-n5-enhanced-t2856934)      |
+
+# Additional Reading (TODO):
+
+You can go here to learn how to use community made overlays
+
+You can go here to learn how to create your own RRO overlays
