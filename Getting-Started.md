@@ -1,0 +1,26 @@
+# **How to start using RRO Overlays**
+
+**Step 1:** To be able to run the the RRO Overlays you must be on a Compatible Rom which has the RRO patches from Sony.
+
+Currently the following roms on these devices are supported:
+
+Nexus 5:
+[Frank N5](http://forum.xda-developers.com/google-nexus-5/development/l-android-lpv-dev-n5-enhanced-t2856934)
+[Simple AOSP](http://forum.xda-developers.com/google-nexus-5/development/rom-simpleaosp-t2933419)
+[Terminus](http://forum.xda-developers.com/google-nexus-5/development/android-5-0-0r7-lrx21v-t2950499)
+
+HTC One M8
+[LiquidSmooth](http://www.drdevs.com/devs/teamliquid/Nightly/?dir=HTC_One_M8_Unified/NO_THEME_Engine)
+
+More roms/devices to come
+
+**Step 2:** You will then need to join the [BitSyko Development](https://plus.google.com/u/0/communities/102261717366580091389)
+
+**Step 3:** You will need to apply for the Google Play Beta testing of the [Overlay Manager BETA](https://play.google.com/apps/testing/org.bitsyko.overlaymanager)
+
+**Step 4:** Download the Overlay Manager on to your device
+
+**Step 5:** Open Overlay Manager so it can Initialize and create the required folders
+
+**Step 6:** Try out the included sample overlays or go to the community/experimental overlays tab in the G+ community to try user made ones.
+
