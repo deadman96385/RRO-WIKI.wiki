@@ -1,10 +1,33 @@
 **# How to install community made overlays**
 
-Step 1: Find an overlay/overlays you want to install (Examples at the end)
+**Step 1:** Find an overlay/overlays you want to install (Examples at the end)
 
-Step 2: Download the apk or zip (If it is a zip first extract it to somewhere)
+**Step 2:** Download the apk or zip (If it is a zip first extract it to somewhere)
 
-Step 3: Copy the overlay apk into 
-     /sdcard/SykoPath-Overlays/Other Overlays
+**Step 3:** Copy the overlay apk into /sdcard/SykoPath-Overlays/Other Overlays
 
+**Step 4:** Go into the Layers app and click refreh 
 
+**Step 5:** Scroll to the Other overlays section
+
+**Step 6:** Press the "Open Category Folder" option
+
+You will now see a list of overlays that you have added, if a overlay is activated it will have a blue background.
+
+**Step 7:** Long press on the overlay you added this will open a FAB menu.
+
+**Step 8:** Click the icon that looks like two pages overlaid (You also can click the menu button and select 'Copy Ovl(s) To /vendor/overlay')
+
+**Step 9:** Select if you want to reboot now or later (Keep in mind nothing will be changed until you reboot)
+
+# Disabling a Overlay
+
+**Step 1:** Open the Layers app go to other overlays
+
+**Step 2:** Long press on the overlay you want disabled and click the trash icon
+
+# Fixing bootloops from installing a bad overlay
+
+**TWRP**
+
+Go /sdcard/SykoPath-Overlays/Other Overlays and remove the bad apk overlay
