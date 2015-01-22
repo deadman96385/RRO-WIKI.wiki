@@ -1,9 +1,9 @@
 **Main**
 
 * [[Home]]
-* [[Getting-Started.md]]
-* [[Installing-Community-Overlays.md]]
+* [Getting Started[Getting-Started]]
+* [Installing a community overlay[Installing-Community-Overlays]]
 
 **Advanced**
-* [[Making-Overlays]]
-* [[Making-a-Rom-compatible]]
+* [Making Overlays[Making-Overlays]]
+* [Making a Rom compatible[Making-a-Rom-compatible]]
