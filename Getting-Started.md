@@ -12,7 +12,7 @@
 
 **Step 6:** Try out the included sample overlays
 
-# Roms with RRO Support:
+# Roms with Layers 1.0 Support:
 
 | Roms          | Devices       |
 | ------------- |:-------------:|
@@ -20,3 +20,9 @@
 | Simple-AOSP   | [Nexus 5](http://forum.xda-developers.com/google-nexus-5/development/rom-simpleaosp-t2933419)      |
 | Terminus      | [Nexus 5](http://forum.xda-developers.com/google-nexus-5/development/android-5-0-0r7-lrx21v-t2950499)      |
 | Frank N5     | [Nexus 5](http://forum.xda-developers.com/google-nexus-5/development/l-android-lpv-dev-n5-enhanced-t2856934)      |
+
+# Roms with Layers 2.0 Support:
+
+| Roms          | Devices       |
+| ------------- |:-------------:|
+|  Not out yet  |               |
