@@ -22,7 +22,7 @@ You will now see a list of overlays that you have added, if a overlay is activat
 
 # Disabling a Overlay
 
-**Step 1:** Open the Layers app go to other overlays
+**Step 1:** Open the Layers app go to the overlay
 
 **Step 2:** Long press on the overlay you want disabled and click the trash icon
 
