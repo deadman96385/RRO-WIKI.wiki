@@ -25,4 +25,4 @@
 
 | Roms          | Devices       |
 | ------------- |:-------------:|
-|  Not out yet  |               |
+|  2.0 is not released  |
