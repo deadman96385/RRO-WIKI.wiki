@@ -3,15 +3,18 @@
 **First and foremost this guide is based on one Brian Gill wrote**
 
 **Prerequisites:**
+
 [Android Studio](http://developer.android.com/sdk/index.html)
+
 Text Editing program (I recommend [Notepad++](http://notepad-plus-plus.org/))
+
 [Apktool](https://code.google.com/p/android-apktool/)
 
-**Step 1: **
+**Step 1:**
 
 Install all of the Prerequisites
 
-**Step 2: **
+**Step 2:**
 
 Update the following options in sdk manager to the mentioned versions
 
