@@ -1,15 +1,15 @@
 **Main**
 
-* [[Home]]
-* [[Time-Line]]
-* [[Getting-Started]]
-* [[Installing-Community-Overlays]]
+* [Home](https://github.com/deadman96385/RRO-WIKI/wiki/Home)
+* [Time-Line](https://github.com/deadman96385/RRO-WIKI/wiki/Time-Line)
+* [Getting-Started](https://github.com/deadman96385/RRO-WIKI/wiki/Getting-Started)
+* [Installing-Community-Overlays](https://github.com/deadman96385/RRO-WIKI/wiki/Installing-Community-Overlays)
 
 **Advanced**
 
-* [[Making-a-Rom-compatible]]
-* [[Making-Overlays]]
+* [Making-a-Rom-compatible](https://github.com/deadman96385/RRO-WIKI/wiki/Making-a-Rom-compatible)
+* [Making-Overlays](https://github.com/deadman96385/RRO-WIKI/wiki/Making-Overlays)
 
 **Theme Related**
-* [[Manifest-tags-and-Priorities]]
-* [[Layer-Types]]
+* [Manifest-tags-and-Priorities](https://github.com/deadman96385/RRO-WIKI/wiki/Manifest-tags-and-Priorities)
+* [Layer-Types](https://github.com/deadman96385/RRO-WIKI/wiki/Layer-Types)
