@@ -10,6 +10,7 @@
 * [Making a Rom compatible](https://github.com/deadman96385/RRO-WIKI/wiki/Making-a-Rom-compatible)
 * [Making Overlays](https://github.com/deadman96385/RRO-WIKI/wiki/Making-Overlays)
 
-**Theme Related**
+**Themer/Dev Resources**
 * [Manifest tags and Priorities](https://github.com/deadman96385/RRO-WIKI/wiki/Manifest-tags-and-Priorities)
 * [Layer Types](https://github.com/deadman96385/RRO-WIKI/wiki/Layer-Types)
+
