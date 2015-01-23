@@ -18,9 +18,9 @@ Install all of the Prerequisites
 
 Update the following options in sdk manager to the mentioned versions
 
-    1.  Android SDK Tools  Rev. 24.0.2
-    2.  Android SDK Platform-tools Rev. 21
-    3.  Android SDK Build-tools Rev. 21.1.2
+    Android SDK Tools  Rev. 24.0.2
+    Android SDK Platform-tools Rev. 21
+    Android SDK Build-tools Rev. 21.1.2
 
 **Step 3:**
 
