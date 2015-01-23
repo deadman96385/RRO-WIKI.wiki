@@ -8,7 +8,7 @@ Priorities work on a per resource basis so if 2 overlays change (in example) the
 
 Now how this works is different then you probably think and it actually loads the highest number first and the lower number is your priority deal breaker.
 
-The range for priorities is 1-255
+**The range for priorities is 1-255**
 
 255 - 240 master master overlays, these should be workarounds to get layers to work properly if they need extra support to allow theming things
 
