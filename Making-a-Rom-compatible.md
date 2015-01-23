@@ -17,9 +17,9 @@ Will take more work you will need to revert the theme engine and all of its supp
 
 You will need to revert the following commits in frameworks base before cherry picking the commits mentioned in aosp based
 
-    git revert b97528cd113acd733e731efcff246fc64f234362
-    git revert 773cb24168335b3d99c90e0c79bd678fce406c90
-    git revert 94f53797c403473c5641ac20f375d4511cb07e32
+    https://github.com/LiquidSmooth/android_frameworks_base/commit/b97528cd113acd733e731efcff246fc64f234362
+    https://github.com/LiquidSmooth/android_frameworks_base/commit/773cb24168335b3d99c90e0c79bd678fce406c90
+    https://github.com/LiquidSmooth/android_frameworks_base/commit/94f53797c403473c5641ac20f375d4511cb07e32
 
 The commit messages for those are these:
 
