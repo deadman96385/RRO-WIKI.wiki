@@ -1,6 +1,7 @@
 **Main**
 
 * [[Home]]
+* [[Time-Line]]
 * [[Getting-Started]]
 * [[Installing-Community-Overlays]]
 
