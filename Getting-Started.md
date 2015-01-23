@@ -16,7 +16,7 @@
 
 | Roms          | Devices       |
 | ------------- |:-------------:|
-| LiquidSmooth  | [HTC One M8](http://www.drdevs.com/devs/teamliquid/Nightly/?dir=HTC_One_M8_Unified/NO_THEME_Engine) |
+| LiquidSmooth  | All devices with builds after 1/22/15 |
 | Simple-AOSP   | [Nexus 5](http://forum.xda-developers.com/google-nexus-5/development/rom-simpleaosp-t2933419)      |
 | Terminus      | [Nexus 5](http://forum.xda-developers.com/google-nexus-5/development/android-5-0-0r7-lrx21v-t2950499)      |
 | Frank N5     | [Nexus 5](http://forum.xda-developers.com/google-nexus-5/development/l-android-lpv-dev-n5-enhanced-t2856934)      |
