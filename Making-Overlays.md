@@ -1,15 +1,19 @@
-![](http://www.venuebit.com/images/Page-Under-Construction.png)
+# Basic guide to build Overlays for RRO
 
-First and foremost this guide is based on one Brian Gill wrote
+**First and foremost this guide is based on one Brian Gill wrote**
 
-Prerequisites:
+**Prerequisites:**
 [Android Studio](http://developer.android.com/sdk/index.html)
 Text Editing program (I recommend [Notepad++](http://notepad-plus-plus.org/))
 [Apktool](https://code.google.com/p/android-apktool/)
 
-Step 1: Install all of the Prerequisites
+**Step 1: **
 
-Step 2: Update the following options in sdk manager to the mentioned versions
+Install all of the Prerequisites
+
+**Step 2: **
+
+Update the following options in sdk manager to the mentioned versions
 
     1.  Android SDK Tools  Rev. 24.0.2
     2.  Android SDK Platform-tools Rev. 21
@@ -27,6 +31,7 @@ Step 7: It will then start loading up and processing everything (If you get a gr
 
 Step 8: Now go to the build menu and select rebuild (This makes sure everything is setup properly and will make your life easier when you are debugging)
 
-Step 9: Now to get the apk you just made go to your projects folder and then out/production/hangouts-overlay and move it to your device
+**Step 9:**
+Now to get the apk you just made go to your projects folder and then out/production/hangouts-overlay and move it to your device
 
 Great job! You have your first overlay built
