@@ -1,7 +1,7 @@
 **Main**
 
 * [Home](https://github.com/deadman96385/RRO-WIKI/wiki/Home)
-* [About]
+* [About](https://github.com/deadman96385/RRO-WIKI/wiki/About-RRO)
 * [Time Line](https://github.com/deadman96385/RRO-WIKI/wiki/Time-Line)
 * [Getting Started](https://github.com/deadman96385/RRO-WIKI/wiki/Getting-Started)
 * [Installing Community Overlays](https://github.com/deadman96385/RRO-WIKI/wiki/Installing-Community-Overlays)
