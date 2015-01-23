@@ -1,4 +1,4 @@
-# Basic guide to build Overlays for RRO
+# Basic guide to build Overlays
 
 **First and foremost this guide is based on one Brian Gill wrote**
 
