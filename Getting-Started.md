@@ -21,6 +21,7 @@
 | Terminus      | [Nexus 5](http://forum.xda-developers.com/google-nexus-5/development/android-5-0-0r7-lrx21v-t2950499)      |
 | Frank N5     | [Nexus 5](http://forum.xda-developers.com/google-nexus-5/development/l-android-lpv-dev-n5-enhanced-t2856934)      |
 | Chroma     | [Nexus 6](http://forum.xda-developers.com/showthread.php?t=3000003)      |
+| Bootpop     | [Nexus 5](http://forum.xda-developers.com/google-nexus-5/development/rom-boostpop-t2981990) [Nexus 4](http://forum.xda-developers.com/nexus-4/development/rom-boostpop-2014-12-31-t2989396)      |
 
 # Roms with Layers 2.0 Support:
 
