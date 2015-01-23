@@ -1,6 +1,6 @@
 # Basic guide to build Overlays
 
-**First and foremost this guide is based on one Brian Gill wrote**
+**First and foremost this guide is based on one Brian Gill wrote, they are his pictures as well**
 
 **Prerequisites:**
 
@@ -33,22 +33,22 @@ Extract the folder to wherever you like but keep in mind your entire project is 
 **Step 5:**
 
 Launch Android Studio and go to the Import an existing android project
-![](http://imgur.com/uXHfjoq)
+![](http://i.imgur.com/uXHfjoq.png)
 
 **Step 6:**
 
 Find the folder where you extracted the zip too and click import
-![]( http://imgur.com/6yAM35l  )
+![]( http://i.imgur.com/6yAM35l.png)
 
 **Step 7:**
 
 It will then start loading up and processing everything (If you get a gradle warning select do not show again and exit the warning)
-![](http://imgur.com/Yrle6wP)
+![](http://i.imgur.com/Yrle6wP.png)
 
 **Step 8:**
 
 Now go to the build menu and select rebuild (This makes sure everything is setup properly and will make your life easier when you are debugging)
-![](http://imgur.com/BGBkt2D )
+![](http://i.imgur.com/BGBkt2D.png)
 
 **Step 9:**
 
