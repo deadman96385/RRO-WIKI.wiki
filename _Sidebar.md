@@ -10,3 +10,5 @@
 * [[Making-Overlays]]
 
 **Theme Related**
+* [[Manifest-tags-and-Priorities]]
+* [[Layer-Types]]
