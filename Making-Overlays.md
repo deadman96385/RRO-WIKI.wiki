@@ -22,19 +22,32 @@ Update the following options in sdk manager to the mentioned versions
     2.  Android SDK Platform-tools Rev. 21
     3.  Android SDK Build-tools Rev. 21.1.2
 
-Step 3: Go [here](https://github.com/BitSyko/Hangouts_overlay) and download the repo as a zip
+**Step 3:**
 
-Step 4: Extract the folder to wherever you like but keep in mind your entire project is in that folder
+Go [here](https://github.com/BitSyko/Hangouts_overlay) and download the repo as a zip
 
-Step 5: Launch Android Studio and go to the Import an existing android project
+**Step 4:**
 
-Step 6: Find the folder where you extracted the zip too and click import
+Extract the folder to wherever you like but keep in mind your entire project is in that folder
 
-Step 7: It will then start loading up and processing everything (If you get a gradle warning select do not show again and exit the warning)
+**Step 5:**
 
-Step 8: Now go to the build menu and select rebuild (This makes sure everything is setup properly and will make your life easier when you are debugging)
+Launch Android Studio and go to the Import an existing android project
+
+**Step 6:**
+
+Find the folder where you extracted the zip too and click import
+
+**Step 7:**
+
+It will then start loading up and processing everything (If you get a gradle warning select do not show again and exit the warning)
+
+**Step 8:**
+
+Now go to the build menu and select rebuild (This makes sure everything is setup properly and will make your life easier when you are debugging)
 
 **Step 9:**
+
 Now to get the apk you just made go to your projects folder and then out/production/hangouts-overlay and move it to your device
 
-Great job! You have your first overlay built
+**Great job! You have your first overlay built**
