@@ -24,3 +24,6 @@ These should be ROM developer tweaks, ROM specific things and bug fixes.
 60 - 10 this should be where we want the user to be able to fine tune a theme so this should be used for simple things like a color choice for say the nav bar
 
 Below 10, let's not play here and don't be a dick and put your priority here because you don't understand how priorities work and you don't want anyone overlaying your theme or changes. I think we might end up putting a filter here to reject anything with a number below 10 just in case of that.
+
+# Example of Priority's being used:
+Say a developer creates a bug fix (or feature or even a translation) and gives it a high priority of 255 because he wants to load it first into the system, then say there is a typo, bad color, wrong spelled word or even something to change there then the next overlay can be used to fix that of say 244 but say that overlay has a typo or say bad translated word and a user puts up bug fix overlay, he would use 243 then and they would all layer on top of each other to create the final product that a user sees.
