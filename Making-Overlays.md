@@ -24,7 +24,7 @@ Update the following options in sdk manager to the mentioned versions
 
 **Step 3:**
 
-Go [here](https://github.com/BitSyko/Hangouts_overlay) and download the repo as a zip
+Go [here](https://github.com/BitSyko/Hangouts_overlay) and download the the example repo as a zip
 
 **Step 4:**
 
